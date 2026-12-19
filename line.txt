@@ -1,0 +1,1 @@
+Bug: the app crashes every time I press delete on the production database, which I have now done three times to confirm.
